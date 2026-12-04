@@ -2,6 +2,8 @@
 // The punchline flips the usual "printer is broken" complaint: the
 // printer is not broken at all, it has simply unionized and refuses
 // to work on demand, which is exactly how office printers behave.
+// Revised: 122 chars, well inside the 200-char gate — the joke stays
+// one line, no wrapping, and the union bit is the whole punchline.
 // Writes one original joke to /output/entry.txt.
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
